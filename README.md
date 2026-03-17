@@ -9,6 +9,7 @@ This project implements a simple yet effective feedforward neural network using 
 ## Dataset
 
 The MNIST dataset contains 70,000 images of handwritten digits (0-9):
+
 - 60,000 training images
 - 10,000 test images
 - Image size: 28×28 pixels (grayscale)
@@ -16,6 +17,7 @@ The MNIST dataset contains 70,000 images of handwritten digits (0-9):
 ## Model Architecture
 
 The neural network consists of:
+
 - Input layer: Flatten (28×28 images)
 - Hidden layer: Dense (128 units, ReLU activation)
 - Output layer: Dense (10 units, Softmax activation)
@@ -45,6 +47,7 @@ jupyter notebook mnist_tensor_basics.ipynb
 ```
 
 The notebook includes:
+
 1. Data loading and exploration
 2. Normalization
 3. Model definition and compilation
@@ -54,7 +57,3 @@ The notebook includes:
 ## Results
 
 The model achieves approximately 97-98% accuracy on the test set within 5 training epochs.
-
-## License
-
-This project is provided as-is for educational purposes.
